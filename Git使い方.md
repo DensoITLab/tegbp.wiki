@@ -8,7 +8,7 @@
 * devからmasterをmergeしてconflict解消してから，masterからdevをmerge， `git merge master`, `git checkout master`，`git merge dev_{name}`
 * devからmasterをrebaseしてconflict解消してからから，masterからdevをmerge -no-ff(-no-ffしないとmasterの歴史になる．) `git rebase master`, `git checkout master`，`git merge --no-ff dev_{name}`
 * devからmasterをmergeしてconflict解消してからから，remoteのdevにpushしてpull request.
-# tips
+# その他
 - merge，conflict対応が少し怖く無くなる `https://www.r-staffing.co.jp/engineer/entry/20190927_1`
 - rebaseについて `https://www-creators.com/archives/1943`
 - 最新コミットに戻る `git reset --hard HEAD`
