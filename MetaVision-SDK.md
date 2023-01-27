@@ -9,7 +9,6 @@ Below is a summary of your order:
 Company: DENSO IT Laboratory, Inc. 
 Name: Yusuke Sekikawa
 Product: METAVISION® INTELLIGENCE SDK Source 
-# of Users: 1
 License ID: SL8193
 License start date: 27/01/2023
 License end date : 27/01/2024 
