@@ -11,4 +11,4 @@
 # その他
 - merge，conflict対応が少し怖く無くなる `https://www.r-staffing.co.jp/engineer/entry/20190927_1`
 - rebaseについて `https://www-creators.com/archives/1943`
-- 最新コミットに戻る `git reset --hard HEAD`
+- 最新コミットに戻る(編集したファイルが消える) `git reset --hard HEAD`
